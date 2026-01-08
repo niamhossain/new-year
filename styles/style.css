@@ -1,0 +1,71 @@
+*{
+    margin: 0px;
+    font-family: "Work Sans", sans-serif;
+}
+.work-sans {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+.banner-1{
+    background-image: url(../images/banner/banner1.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    padding-top: 216px;
+    padding-left: 845px;
+    padding-right: 230px;
+    max-width: 1600px;
+}
+.banner-1 h1{
+    font-size: 65px;
+    font-weight: bold;
+    color: #151414;    
+    padding-bottom: 24px;
+}
+.banner-1 p{
+    line-height: 26px;
+    font-size: 16;
+    color: #444343;
+    padding-bottom: 32px;
+}
+.right-align{
+    text-align: right;
+}
+.btn{
+    padding: 20px 25px;
+    background-color: #F15B22;
+    color: #ffffff;
+    border: none;
+    font-size: 20px;
+    border-radius: 5px;
+    font-weight: 500;
+}
+#pad-bot{
+    padding-bottom: 166px;
+}
+.failures ul li{
+    padding-left: 0px;
+    list-style: none;
+}
+.color-green{
+    color: #16D887;
+}
+.failures p,ul{
+    line-height: 26px;
+    font-size: 16px;
+    text-align: left;
+    padding-top: 16px;
+}
+.failures h2{
+        padding-top: 239px;
+        font-size: 40px;
+        padding-bottom: 8px;
+}
+.failures-container{
+    margin: 131px 322px 130px 206px;
+    display: flex;
+    gap: 87px;
+    justify-content: space-around;
+}
+#ul-pad{
+    padding-left: 0px;
+}
